@@ -1,0 +1,3 @@
+interface:
+  display_name: "Skydive 三家牌河"
+  short_description: "在雀魂助手中按座位核对雀魂的可见弃牌与副露，分别写入六个独立输入框"

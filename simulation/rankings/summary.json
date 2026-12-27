@@ -1,0 +1,120 @@
+{
+  "east": {
+    "matches": 10000,
+    "hands": 54176,
+    "counts": [
+      2563,
+      2957,
+      2827,
+      1653
+    ],
+    "percentages": [
+      25.63,
+      29.57,
+      28.27,
+      16.53
+    ],
+    "rank_ci95_pct": [
+      [
+        24.784,
+        26.495
+      ],
+      [
+        28.684,
+        30.472
+      ],
+      [
+        27.396,
+        29.161
+      ],
+      [
+        15.815,
+        17.271
+      ]
+    ],
+    "average_rank": 2.357,
+    "top_two_pct": 55.2,
+    "mean_points": 26580.32,
+    "extensions": 579,
+    "endings": {
+      "target": 7166,
+      "bust": 1199,
+      "dealer_stop": 1631,
+      "extension_limit": 4
+    },
+    "events": {
+      "draw": 7067,
+      "double_ron": 466,
+      "ron": 32300,
+      "tsumo": 13519,
+      "four_riichi": 673,
+      "four_winds": 151
+    },
+    "seat_counts": {
+      "0": 2500,
+      "1": 2500,
+      "2": 2500,
+      "3": 2500
+    }
+  },
+  "south": {
+    "matches": 10000,
+    "hands": 96553,
+    "counts": [
+      2620,
+      2939,
+      2772,
+      1669
+    ],
+    "percentages": [
+      26.2,
+      29.39,
+      27.72,
+      16.69
+    ],
+    "rank_ci95_pct": [
+      [
+        25.347,
+        27.071
+      ],
+      [
+        28.505,
+        30.291
+      ],
+      [
+        26.851,
+        28.606
+      ],
+      [
+        15.972,
+        17.434
+      ]
+    ],
+    "average_rank": 2.349,
+    "top_two_pct": 55.59,
+    "mean_points": 27379.4,
+    "extensions": 155,
+    "endings": {
+      "target": 5070,
+      "bust": 4103,
+      "dealer_stop": 826,
+      "extension_limit": 1
+    },
+    "events": {
+      "ron": 56983,
+      "draw": 12849,
+      "tsumo": 24388,
+      "four_riichi": 1179,
+      "four_winds": 256,
+      "double_ron": 894,
+      "nagashi": 1,
+      "triple_ron": 3
+    },
+    "seat_counts": {
+      "0": 2500,
+      "1": 2500,
+      "2": 2500,
+      "3": 2500
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "hands": 100000,
+    "eligible_turns": 1120191,
+    "wins": 24251,
+    "deal_in": 7696,
+    "rank1": 4565,
+    "matches": 13537,
+    "rank2": 3815,
+    "rank4": 2024,
+    "rank3": 3133,
+    "truncated": 831,
+    "decisions": 624271
+  },
+  "seed": 772731,
+  "updates": 40,
+  "steps": 4956,
+  "workers": 5,
+  "gamma": 0.997,
+  "gae_lambda": 0.97,
+  "clip": 0.2,
+  "epochs": 4,
+  "minibatch": 512,
+  "actor_lr": 0.00045,
+  "critic_lr": 0.002,
+  "rank_rewards": [
+    1.0,
+    0.3,
+    -0.3,
+    -1.2
+  ],
+  "seconds": 585.5058940839954,
+  "rollout_seconds": 579.8683622495737,
+  "optimize_seconds": 5.501466289861128,
+  "hands_per_second": 170.79247367175816,
+  "actor_shift_l2": 2.556865930557251,
+  "bc_sha256": "2175bea214b08f03d40f2a3cb953d1680d1088a7b67396dfe374bef283e0f060",
+  "sha256": "7b0f3cc18ba0cad088508caaeeb94bb535ce66cd934c7c69fe711165449a0578"
+}

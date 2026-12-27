@@ -1,0 +1,278 @@
+{
+  "id": "jade-throne-2019-v2",
+  "sha256": "443dca155556ea6f003cd7b5bfbb57da72a94adcfd06cd179e54dca19c28d152",
+  "source": {
+    "majsoul-jade-2019.tar": {
+      "sha256": "5d19704823e60ed4114c546137b71b9ff98fe84df6f91948697847f0baf234dd",
+      "records": 13581,
+      "test_draws": 17554,
+      "test": 1206,
+      "train_draws": 216363,
+      "train": 9929,
+      "validation_draws": 18267,
+      "validation": 1261,
+      "rejected_ValueError": 1161,
+      "rejected_KeyError": 24
+    },
+    "majsoul-throne-2019.tar": {
+      "sha256": "c6e54d1b2cce000059573bb646201994986edf1bbf7d6b12d0726bad48dd9641",
+      "records": 7603,
+      "validation_draws": 11111,
+      "validation": 770,
+      "train_draws": 130677,
+      "train": 6014,
+      "test_draws": 11481,
+      "test": 796,
+      "rejected_ValueError": 23
+    },
+    "majsoul-throne-2026.tar": {
+      "sha256": "86319ea7d42ff9ec6d877567ad83d1788c5840a49abaf672e6330d6132501f02",
+      "records": 23182,
+      "unsampled": 20817,
+      "future_draws": 34148,
+      "future": 2365
+    }
+  },
+  "fit": {
+    "train_games": 15943,
+    "train_decisions": 346973,
+    "candidate_rows": 3770816,
+    "train_nll": 1.0638854953090942,
+    "validation_games": 2031,
+    "validation_decisions": 29370,
+    "validation_nll": 1.0447958359922396,
+    "ridge": 0.0001,
+    "iterations": 100,
+    "selected_iteration": 61,
+    "stop": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  "ensemble_fit": {
+    "linear": {
+      "nll": 1.0447958355596436,
+      "top1": 0.6357167177391897
+    },
+    "trees": {
+      "nll": 0.9379551577375805,
+      "top1": 0.6623084780388151
+    },
+    "combined": {
+      "nll": 0.9347294513248084,
+      "top1": 0.6623084780388151
+    },
+    "mix": [
+      0.0,
+      0.9230410699959195
+    ],
+    "export_max_error": 1.3087624317620339e-09
+  },
+  "validation": {
+    "games": 2031,
+    "decisions": 29370,
+    "draw_known": 29370,
+    "baseline": [
+      54.2867,
+      53.6974,
+      54.8759
+    ],
+    "draw": {
+      "top1": [
+        66.2308,
+        65.69,
+        66.7717
+      ],
+      "top3": [
+        92.9486,
+        92.6446,
+        93.2525
+      ],
+      "guarded": [
+        61.0283,
+        60.4689,
+        61.5876
+      ],
+      "top1_delta_pp": [
+        11.9442,
+        11.3759,
+        12.5124
+      ],
+      "guarded_delta_pp": [
+        6.7416,
+        6.3435,
+        7.1397
+      ],
+      "changed": 4620,
+      "gains": 2823,
+      "losses": 843
+    },
+    "snapshot": {
+      "top1": [
+        64.5591,
+        63.9977,
+        65.1204
+      ],
+      "top3": [
+        92.4481,
+        92.1306,
+        92.7655
+      ],
+      "guarded": [
+        59.7889,
+        59.2222,
+        60.3556
+      ],
+      "top1_delta_pp": [
+        10.2724,
+        9.7205,
+        10.8243
+      ],
+      "guarded_delta_pp": [
+        5.5022,
+        5.1328,
+        5.8716
+      ],
+      "changed": 3923,
+      "gains": 2355,
+      "losses": 739
+    }
+  },
+  "test": {
+    "games": 2002,
+    "decisions": 29031,
+    "draw_known": 29031,
+    "baseline": [
+      54.4211,
+      53.8393,
+      55.0029
+    ],
+    "draw": {
+      "top1": [
+        66.3119,
+        65.7672,
+        66.8566
+      ],
+      "top3": [
+        92.5459,
+        92.2313,
+        92.8605
+      ],
+      "guarded": [
+        61.3069,
+        60.7254,
+        61.8883
+      ],
+      "top1_delta_pp": [
+        11.8907,
+        11.3449,
+        12.4366
+      ],
+      "guarded_delta_pp": [
+        6.8857,
+        6.4896,
+        7.2818
+      ],
+      "changed": 4554,
+      "gains": 2786,
+      "losses": 787
+    },
+    "snapshot": {
+      "top1": [
+        64.6206,
+        64.0668,
+        65.1744
+      ],
+      "top3": [
+        92.26,
+        91.9411,
+        92.5789
+      ],
+      "guarded": [
+        59.9428,
+        59.3594,
+        60.5262
+      ],
+      "top1_delta_pp": [
+        10.1994,
+        9.6791,
+        10.7198
+      ],
+      "guarded_delta_pp": [
+        5.5217,
+        5.1511,
+        5.8923
+      ],
+      "changed": 3881,
+      "gains": 2313,
+      "losses": 710
+    }
+  },
+  "future": {
+    "games": 2365,
+    "decisions": 34141,
+    "draw_known": 34141,
+    "baseline": [
+      54.6938,
+      54.1482,
+      55.2394
+    ],
+    "draw": {
+      "top1": [
+        66.6999,
+        66.1832,
+        67.2165
+      ],
+      "top3": [
+        93.1314,
+        92.8587,
+        93.4042
+      ],
+      "guarded": [
+        61.7205,
+        61.1707,
+        62.2703
+      ],
+      "top1_delta_pp": [
+        12.0061,
+        11.4935,
+        12.5187
+      ],
+      "guarded_delta_pp": [
+        7.0267,
+        6.6572,
+        7.3963
+      ],
+      "changed": 5384,
+      "gains": 3350,
+      "losses": 951
+    },
+    "snapshot": {
+      "top1": [
+        64.7872,
+        64.2555,
+        65.3189
+      ],
+      "top3": [
+        92.8502,
+        92.5676,
+        93.1329
+      ],
+      "guarded": [
+        60.2706,
+        59.7165,
+        60.8248
+      ],
+      "top1_delta_pp": [
+        10.0934,
+        9.6036,
+        10.5832
+      ],
+      "guarded_delta_pp": [
+        5.5769,
+        5.2388,
+        5.915
+      ],
+      "changed": 4538,
+      "gains": 2729,
+      "losses": 825
+    }
+  }
+}

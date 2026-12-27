@@ -1,0 +1,135 @@
+{
+  "seed": 630847,
+  "variants": {
+    "auto": {
+      "full": {
+        "n": 1000,
+        "skipped": 0,
+        "different_cuts": 421,
+        "prefixes": {
+          "0": 1000
+        },
+        "paired_win_pp_mean_low_high": [
+          1.2,
+          0.203,
+          2.197
+        ],
+        "paired_deal_in_pp_mean_low_high": [
+          0.8,
+          -0.439,
+          2.039
+        ],
+        "paired_points_mean_low_high": [
+          35.3,
+          -106.097,
+          176.697
+        ],
+        "candidate": {
+          "wins": 193,
+          "tsumo": 62,
+          "ron": 131,
+          "deal_ins": 83,
+          "draws": 141,
+          "mean_points": 55.2
+        },
+        "legacy": {
+          "wins": 181,
+          "tsumo": 59,
+          "ron": 122,
+          "deal_ins": 75,
+          "draws": 149,
+          "mean_points": 19.9
+        }
+      },
+      "mid": {
+        "n": 1000,
+        "skipped": 91,
+        "different_cuts": 430,
+        "prefixes": {
+          "5": 174,
+          "3": 152,
+          "7": 165,
+          "4": 156,
+          "6": 177,
+          "8": 176
+        },
+        "paired_win_pp_mean_low_high": [
+          1.2,
+          0.47,
+          1.93
+        ],
+        "paired_deal_in_pp_mean_low_high": [
+          -0.1,
+          -1.192,
+          0.992
+        ],
+        "paired_points_mean_low_high": [
+          81.1,
+          -3.626,
+          165.826
+        ],
+        "candidate": {
+          "wins": 172,
+          "tsumo": 49,
+          "ron": 123,
+          "deal_ins": 69,
+          "draws": 268,
+          "mean_points": 92.1
+        },
+        "legacy": {
+          "wins": 160,
+          "tsumo": 47,
+          "ron": 113,
+          "deal_ins": 70,
+          "draws": 275,
+          "mean_points": 11
+        }
+      },
+      "pooled": {
+        "n": 2000,
+        "skipped": 91,
+        "different_cuts": 851,
+        "prefixes": {
+          "0": 1000,
+          "5": 174,
+          "3": 152,
+          "7": 165,
+          "4": 156,
+          "6": 177,
+          "8": 176
+        },
+        "paired_win_pp_mean_low_high": [
+          1.2,
+          0.582,
+          1.818
+        ],
+        "paired_deal_in_pp_mean_low_high": [
+          0.35,
+          -0.476,
+          1.176
+        ],
+        "paired_points_mean_low_high": [
+          58.2,
+          -24.205,
+          140.605
+        ],
+        "candidate": {
+          "wins": 365,
+          "tsumo": 111,
+          "ron": 254,
+          "deal_ins": 152,
+          "draws": 409,
+          "mean_points": 73.65
+        },
+        "legacy": {
+          "wins": 341,
+          "tsumo": 106,
+          "ron": 235,
+          "deal_ins": 145,
+          "draws": 424,
+          "mean_points": 15.45
+        }
+      }
+    }
+  }
+}

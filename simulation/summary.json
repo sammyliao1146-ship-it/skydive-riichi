@@ -1,0 +1,131 @@
+{
+  "seed": 264031,
+  "full": {
+    "n": 1000,
+    "skipped": 0,
+    "different_cuts": 535,
+    "prefixes": {
+      "0": 1000
+    },
+    "auto": {
+      "wins": 187,
+      "tsumo": 36,
+      "ron": 151,
+      "deal_ins": 98,
+      "draws": 121,
+      "mean_points": -105
+    },
+    "efficiency": {
+      "wins": 205,
+      "tsumo": 43,
+      "ron": 162,
+      "deal_ins": 170,
+      "draws": 99,
+      "mean_points": -302
+    },
+    "paired_win_pp_mean_low_high": [
+      -1.8,
+      -2.713,
+      -0.887
+    ],
+    "paired_deal_in_pp_mean_low_high": [
+      -7.2,
+      -9.208,
+      -5.192
+    ],
+    "paired_points_mean_low_high": [
+      197,
+      41.497,
+      352.503
+    ]
+  },
+  "mid": {
+    "n": 1000,
+    "skipped": 105,
+    "different_cuts": 542,
+    "prefixes": {
+      "5": 175,
+      "7": 167,
+      "4": 150,
+      "6": 148,
+      "3": 189,
+      "8": 171
+    },
+    "auto": {
+      "wins": 151,
+      "tsumo": 42,
+      "ron": 109,
+      "deal_ins": 72,
+      "draws": 254,
+      "mean_points": -101
+    },
+    "efficiency": {
+      "wins": 186,
+      "tsumo": 52,
+      "ron": 134,
+      "deal_ins": 141,
+      "draws": 210,
+      "mean_points": -105
+    },
+    "paired_win_pp_mean_low_high": [
+      -3.5,
+      -4.705,
+      -2.295
+    ],
+    "paired_deal_in_pp_mean_low_high": [
+      -6.9,
+      -8.902,
+      -4.898
+    ],
+    "paired_points_mean_low_high": [
+      4,
+      -165.806,
+      173.806
+    ]
+  },
+  "pooled": {
+    "n": 2000,
+    "skipped": 105,
+    "different_cuts": 1077,
+    "prefixes": {
+      "0": 1000,
+      "5": 175,
+      "7": 167,
+      "4": 150,
+      "6": 148,
+      "3": 189,
+      "8": 171
+    },
+    "auto": {
+      "wins": 338,
+      "tsumo": 78,
+      "ron": 260,
+      "deal_ins": 170,
+      "draws": 375,
+      "mean_points": -103
+    },
+    "efficiency": {
+      "wins": 391,
+      "tsumo": 95,
+      "ron": 296,
+      "deal_ins": 311,
+      "draws": 309,
+      "mean_points": -203.5
+    },
+    "paired_win_pp_mean_low_high": [
+      -2.65,
+      -3.407,
+      -1.893
+    ],
+    "paired_deal_in_pp_mean_low_high": [
+      -7.05,
+      -8.467,
+      -5.633
+    ],
+    "paired_points_mean_low_high": [
+      100.5,
+      -14.674,
+      215.674
+    ]
+  }
+}

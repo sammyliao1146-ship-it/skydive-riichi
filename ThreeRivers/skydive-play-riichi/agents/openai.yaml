@@ -1,0 +1,9 @@
+interface:
+  display_name: "Skydive 雀魂打牌助手"
+  short_description: "Skydive 在雀魂助手内用本机 human 模型逐巡判断弃牌和鸣牌，结果不转发到聊天"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "skydive-riichi"
+      description: "本机四麻 human 模型和增量牌局工具"
+      transport: "stdio"

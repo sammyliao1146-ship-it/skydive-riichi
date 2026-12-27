@@ -1,0 +1,1327 @@
+{
+  "actions": {
+    "turns": 525020,
+    "defend": 104639,
+    "riichi": 15118,
+    "pon": 6224,
+    "route_yakuhai": 7234,
+    "chi": 3312,
+    "kakan": 191,
+    "tsumo": 3792,
+    "ron": 7744,
+    "ankan": 581,
+    "route_tanyao": 1917,
+    "deal_in": 3970,
+    "route_honitsu": 47,
+    "rinshan": 20,
+    "daiminkan": 184,
+    "route_sanshoku_doujun": 225,
+    "route_ittsu": 83,
+    "route_chanta": 23,
+    "route_toitoi": 5,
+    "route_sanshoku_doukou": 1,
+    "route_junchan": 1
+  },
+  "by_lineup_and_length": {
+    "efficiency": {
+      "east": {
+        "current": {
+          "games": 300,
+          "hands": 1610,
+          "rank_counts": [
+            80,
+            95,
+            89,
+            36
+          ],
+          "avg_rank": 2.27,
+          "net": 1751.7,
+          "win_pct": 23.043,
+          "deal_in_pct": 6.398,
+          "calls": 279,
+          "riichi": 493,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 1607,
+          "rank_counts": [
+            85,
+            93,
+            86,
+            36
+          ],
+          "avg_rank": 2.24333,
+          "net": 2265.7,
+          "win_pct": 24.269,
+          "deal_in_pct": 6.036,
+          "calls": 306,
+          "riichi": 484,
+          "rank_delta": [
+            -0.02667,
+            -0.10006,
+            0.04673
+          ],
+          "first_pp": [
+            1.66667,
+            -1.6,
+            4.93333
+          ],
+          "last_pp": [
+            0,
+            -3.06953,
+            3.06953
+          ]
+        }
+      },
+      "south": {
+        "current": {
+          "games": 300,
+          "hands": 2907,
+          "rank_counts": [
+            90,
+            91,
+            76,
+            43
+          ],
+          "avg_rank": 2.24,
+          "net": 3480.3,
+          "win_pct": 22.291,
+          "deal_in_pct": 6.777,
+          "calls": 530,
+          "riichi": 913,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 2882,
+          "rank_counts": [
+            83,
+            104,
+            73,
+            40
+          ],
+          "avg_rank": 2.23333,
+          "net": 3870.3,
+          "win_pct": 22.831,
+          "deal_in_pct": 6.489,
+          "calls": 567,
+          "riichi": 894,
+          "rank_delta": [
+            -0.00667,
+            -0.09249,
+            0.07916
+          ],
+          "first_pp": [
+            -2.33333,
+            -6.41165,
+            1.74498
+          ],
+          "last_pp": [
+            -1,
+            -4.13646,
+            2.13646
+          ]
+        }
+      }
+    },
+    "attack": {
+      "east": {
+        "current": {
+          "games": 300,
+          "hands": 1650,
+          "rank_counts": [
+            89,
+            88,
+            87,
+            36
+          ],
+          "avg_rank": 2.23333,
+          "net": 2996,
+          "win_pct": 24.424,
+          "deal_in_pct": 6.0,
+          "calls": 278,
+          "riichi": 523,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 1661,
+          "rank_counts": [
+            90,
+            94,
+            80,
+            36
+          ],
+          "avg_rank": 2.20667,
+          "net": 3163.7,
+          "win_pct": 25.166,
+          "deal_in_pct": 6.02,
+          "calls": 292,
+          "riichi": 537,
+          "rank_delta": [
+            -0.02667,
+            -0.09647,
+            0.04314
+          ],
+          "first_pp": [
+            0.33333,
+            -3.19065,
+            3.85732
+          ],
+          "last_pp": [
+            0,
+            -2.06947,
+            2.06947
+          ]
+        }
+      },
+      "south": {
+        "current": {
+          "games": 300,
+          "hands": 2897,
+          "rank_counts": [
+            109,
+            96,
+            72,
+            23
+          ],
+          "avg_rank": 2.03,
+          "net": 7063,
+          "win_pct": 25.613,
+          "deal_in_pct": 5.316,
+          "calls": 510,
+          "riichi": 935,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 2911,
+          "rank_counts": [
+            109,
+            95,
+            80,
+            16
+          ],
+          "avg_rank": 2.01,
+          "net": 7088,
+          "win_pct": 25.799,
+          "deal_in_pct": 5.703,
+          "calls": 581,
+          "riichi": 896,
+          "rank_delta": [
+            -0.02,
+            -0.0985,
+            0.0585
+          ],
+          "first_pp": [
+            0,
+            -4.24116,
+            4.24116
+          ],
+          "last_pp": [
+            -2.33333,
+            -4.85407,
+            0.18741
+          ]
+        }
+      }
+    },
+    "cautious": {
+      "east": {
+        "current": {
+          "games": 300,
+          "hands": 1691,
+          "rank_counts": [
+            122,
+            75,
+            43,
+            60
+          ],
+          "avg_rank": 2.13667,
+          "net": 3836.7,
+          "win_pct": 21.053,
+          "deal_in_pct": 7.569,
+          "calls": 288,
+          "riichi": 601,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 1701,
+          "rank_counts": [
+            126,
+            71,
+            40,
+            63
+          ],
+          "avg_rank": 2.13333,
+          "net": 3992.7,
+          "win_pct": 22.34,
+          "deal_in_pct": 7.819,
+          "calls": 331,
+          "riichi": 592,
+          "rank_delta": [
+            -0.00333,
+            -0.09138,
+            0.08471
+          ],
+          "first_pp": [
+            1.33333,
+            -2.69798,
+            5.36465
+          ],
+          "last_pp": [
+            1,
+            -1.99681,
+            3.99681
+          ]
+        }
+      },
+      "south": {
+        "current": {
+          "games": 300,
+          "hands": 3274,
+          "rank_counts": [
+            129,
+            69,
+            53,
+            49
+          ],
+          "avg_rank": 2.07333,
+          "net": 5872.7,
+          "win_pct": 21.808,
+          "deal_in_pct": 7.575,
+          "calls": 553,
+          "riichi": 1117,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 3285,
+          "rank_counts": [
+            140,
+            63,
+            43,
+            54
+          ],
+          "avg_rank": 2.03667,
+          "net": 6710,
+          "win_pct": 22.435,
+          "deal_in_pct": 7.793,
+          "calls": 629,
+          "riichi": 1116,
+          "rank_delta": [
+            -0.03667,
+            -0.13073,
+            0.0574
+          ],
+          "first_pp": [
+            3.66667,
+            -0.98835,
+            8.32168
+          ],
+          "last_pp": [
+            1.66667,
+            -1.97212,
+            5.30545
+          ]
+        }
+      }
+    },
+    "value": {
+      "east": {
+        "current": {
+          "games": 300,
+          "hands": 1617,
+          "rank_counts": [
+            89,
+            98,
+            80,
+            33
+          ],
+          "avg_rank": 2.19,
+          "net": 3614,
+          "win_pct": 25.788,
+          "deal_in_pct": 6.432,
+          "calls": 277,
+          "riichi": 535,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 1619,
+          "rank_counts": [
+            93,
+            91,
+            75,
+            41
+          ],
+          "avg_rank": 2.21333,
+          "net": 3735.3,
+          "win_pct": 26.498,
+          "deal_in_pct": 6.609,
+          "calls": 299,
+          "riichi": 541,
+          "rank_delta": [
+            0.02333,
+            -0.04979,
+            0.09645
+          ],
+          "first_pp": [
+            1.33333,
+            -2.00017,
+            4.66683
+          ],
+          "last_pp": [
+            2.66667,
+            -0.24436,
+            5.57769
+          ]
+        }
+      },
+      "south": {
+        "current": {
+          "games": 300,
+          "hands": 2922,
+          "rank_counts": [
+            86,
+            103,
+            71,
+            40
+          ],
+          "avg_rank": 2.21667,
+          "net": 4704,
+          "win_pct": 24.367,
+          "deal_in_pct": 7.016,
+          "calls": 521,
+          "riichi": 906,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 2931,
+          "rank_counts": [
+            95,
+            100,
+            68,
+            37
+          ],
+          "avg_rank": 2.15667,
+          "net": 5193.3,
+          "win_pct": 25.281,
+          "deal_in_pct": 6.892,
+          "calls": 573,
+          "riichi": 912,
+          "rank_delta": [
+            -0.06,
+            -0.13878,
+            0.01878
+          ],
+          "first_pp": [
+            3,
+            -0.96616,
+            6.96616
+          ],
+          "last_pp": [
+            -1,
+            -4.27016,
+            2.27016
+          ]
+        }
+      }
+    },
+    "silent": {
+      "east": {
+        "current": {
+          "games": 300,
+          "hands": 1729,
+          "rank_counts": [
+            158,
+            58,
+            44,
+            40
+          ],
+          "avg_rank": 1.88667,
+          "net": 6652.7,
+          "win_pct": 32.967,
+          "deal_in_pct": 10.411,
+          "calls": 414,
+          "riichi": 687,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 1696,
+          "rank_counts": [
+            159,
+            60,
+            35,
+            46
+          ],
+          "avg_rank": 1.89333,
+          "net": 7110.7,
+          "win_pct": 34.493,
+          "deal_in_pct": 10.142,
+          "calls": 443,
+          "riichi": 662,
+          "rank_delta": [
+            0.00667,
+            -0.08588,
+            0.09921
+          ],
+          "first_pp": [
+            0.33333,
+            -4.24749,
+            4.91415
+          ],
+          "last_pp": [
+            2,
+            -1.45546,
+            5.45546
+          ]
+        }
+      },
+      "south": {
+        "current": {
+          "games": 300,
+          "hands": 3309,
+          "rank_counts": [
+            173,
+            61,
+            37,
+            29
+          ],
+          "avg_rank": 1.74,
+          "net": 12784.7,
+          "win_pct": 32.185,
+          "deal_in_pct": 9.338,
+          "calls": 833,
+          "riichi": 1341,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 3257,
+          "rank_counts": [
+            181,
+            43,
+            43,
+            33
+          ],
+          "avg_rank": 1.76,
+          "net": 13464.3,
+          "win_pct": 34.173,
+          "deal_in_pct": 9.303,
+          "calls": 904,
+          "riichi": 1286,
+          "rank_delta": [
+            0.02,
+            -0.08136,
+            0.12136
+          ],
+          "first_pp": [
+            2.66667,
+            -2.13285,
+            7.46618
+          ],
+          "last_pp": [
+            1.33333,
+            -2.00017,
+            4.66683
+          ]
+        }
+      }
+    },
+    "speed": {
+      "east": {
+        "current": {
+          "games": 300,
+          "hands": 1593,
+          "rank_counts": [
+            91,
+            80,
+            75,
+            54
+          ],
+          "avg_rank": 2.30667,
+          "net": 2439,
+          "win_pct": 23.54,
+          "deal_in_pct": 9.479,
+          "calls": 338,
+          "riichi": 459,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 1582,
+          "rank_counts": [
+            86,
+            80,
+            79,
+            55
+          ],
+          "avg_rank": 2.34333,
+          "net": 2213.7,
+          "win_pct": 23.767,
+          "deal_in_pct": 9.545,
+          "calls": 335,
+          "riichi": 472,
+          "rank_delta": [
+            0.03667,
+            -0.05079,
+            0.12412
+          ],
+          "first_pp": [
+            -1.66667,
+            -5.53369,
+            2.20035
+          ],
+          "last_pp": [
+            0.33333,
+            -2.80495,
+            3.47162
+          ]
+        }
+      },
+      "south": {
+        "current": {
+          "games": 300,
+          "hands": 3020,
+          "rank_counts": [
+            75,
+            94,
+            84,
+            47
+          ],
+          "avg_rank": 2.34333,
+          "net": 2004,
+          "win_pct": 19.934,
+          "deal_in_pct": 9.007,
+          "calls": 504,
+          "riichi": 834,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 2993,
+          "rank_counts": [
+            74,
+            95,
+            89,
+            42
+          ],
+          "avg_rank": 2.33,
+          "net": 1900.7,
+          "win_pct": 20.748,
+          "deal_in_pct": 10.023,
+          "calls": 561,
+          "riichi": 836,
+          "rank_delta": [
+            -0.01333,
+            -0.10995,
+            0.08328
+          ],
+          "first_pp": [
+            -0.33333,
+            -4.62452,
+            3.95785
+          ],
+          "last_pp": [
+            -1.66667,
+            -5.64289,
+            2.30956
+          ]
+        }
+      }
+    },
+    "balanced": {
+      "east": {
+        "current": {
+          "games": 300,
+          "hands": 1652,
+          "rank_counts": [
+            89,
+            81,
+            70,
+            60
+          ],
+          "avg_rank": 2.33667,
+          "net": 2083.3,
+          "win_pct": 22.094,
+          "deal_in_pct": 8.535,
+          "calls": 257,
+          "riichi": 561,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 1627,
+          "rank_counts": [
+            87,
+            87,
+            73,
+            53
+          ],
+          "avg_rank": 2.30667,
+          "net": 2049,
+          "win_pct": 22.557,
+          "deal_in_pct": 8.666,
+          "calls": 268,
+          "riichi": 546,
+          "rank_delta": [
+            -0.03,
+            -0.11651,
+            0.05651
+          ],
+          "first_pp": [
+            -0.66667,
+            -4.90715,
+            3.57382
+          ],
+          "last_pp": [
+            -2.33333,
+            -5.84758,
+            1.18091
+          ]
+        }
+      },
+      "south": {
+        "current": {
+          "games": 300,
+          "hands": 3134,
+          "rank_counts": [
+            95,
+            74,
+            62,
+            69
+          ],
+          "avg_rank": 2.35,
+          "net": 1536.3,
+          "win_pct": 21.825,
+          "deal_in_pct": 8.551,
+          "calls": 509,
+          "riichi": 1043,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 3159,
+          "rank_counts": [
+            109,
+            68,
+            62,
+            61
+          ],
+          "avg_rank": 2.25,
+          "net": 3581.3,
+          "win_pct": 23.077,
+          "deal_in_pct": 7.819,
+          "calls": 552,
+          "riichi": 1043,
+          "rank_delta": [
+            -0.1,
+            -0.18756,
+            -0.01244
+          ],
+          "first_pp": [
+            4.66667,
+            0.25977,
+            9.07356
+          ],
+          "last_pp": [
+            -2.66667,
+            -6.35629,
+            1.02296
+          ]
+        }
+      }
+    },
+    "mixed": {
+      "east": {
+        "current": {
+          "games": 300,
+          "hands": 1689,
+          "rank_counts": [
+            91,
+            90,
+            72,
+            47
+          ],
+          "avg_rank": 2.25,
+          "net": 1706.3,
+          "win_pct": 22.38,
+          "deal_in_pct": 7.756,
+          "calls": 302,
+          "riichi": 500,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 1693,
+          "rank_counts": [
+            88,
+            94,
+            64,
+            54
+          ],
+          "avg_rank": 2.28,
+          "net": 1999,
+          "win_pct": 23.863,
+          "deal_in_pct": 8.387,
+          "calls": 341,
+          "riichi": 505,
+          "rank_delta": [
+            0.03,
+            -0.06038,
+            0.12038
+          ],
+          "first_pp": [
+            -1,
+            -4.9791,
+            2.9791
+          ],
+          "last_pp": [
+            2.33333,
+            -0.92808,
+            5.59475
+          ]
+        }
+      },
+      "south": {
+        "current": {
+          "games": 300,
+          "hands": 3007,
+          "rank_counts": [
+            102,
+            97,
+            61,
+            40
+          ],
+          "avg_rank": 2.13,
+          "net": 5442.3,
+          "win_pct": 24.11,
+          "deal_in_pct": 7.749,
+          "calls": 500,
+          "riichi": 950,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 3003,
+          "rank_counts": [
+            116,
+            92,
+            56,
+            36
+          ],
+          "avg_rank": 2.04,
+          "net": 6836.3,
+          "win_pct": 25.874,
+          "deal_in_pct": 7.792,
+          "calls": 573,
+          "riichi": 956,
+          "rank_delta": [
+            -0.09,
+            -0.18268,
+            0.00268
+          ],
+          "first_pp": [
+            4.66667,
+            0.06952,
+            9.26382
+          ],
+          "last_pp": [
+            -1.33333,
+            -4.53578,
+            1.86912
+          ]
+        }
+      }
+    },
+    "peers": {
+      "east": {
+        "current": {
+          "games": 300,
+          "hands": 1622,
+          "rank_counts": [
+            83,
+            79,
+            63,
+            75
+          ],
+          "avg_rank": 2.43333,
+          "net": 783,
+          "win_pct": 20.099,
+          "deal_in_pct": 9.926,
+          "calls": 341,
+          "riichi": 471,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 1620,
+          "rank_counts": [
+            90,
+            79,
+            60,
+            71
+          ],
+          "avg_rank": 2.37333,
+          "net": 1360.7,
+          "win_pct": 21.296,
+          "deal_in_pct": 10.679,
+          "calls": 349,
+          "riichi": 482,
+          "rank_delta": [
+            -0.06,
+            -0.14556,
+            0.02556
+          ],
+          "first_pp": [
+            2.33333,
+            -1.30074,
+            5.96741
+          ],
+          "last_pp": [
+            -1.33333,
+            -4.79293,
+            2.12626
+          ]
+        }
+      },
+      "south": {
+        "current": {
+          "games": 300,
+          "hands": 3161,
+          "rank_counts": [
+            80,
+            77,
+            69,
+            74
+          ],
+          "avg_rank": 2.45667,
+          "net": 368,
+          "win_pct": 19.045,
+          "deal_in_pct": 11.104,
+          "calls": 637,
+          "riichi": 900,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 3175,
+          "rank_counts": [
+            88,
+            72,
+            65,
+            75
+          ],
+          "avg_rank": 2.42333,
+          "net": 1169,
+          "win_pct": 20.913,
+          "deal_in_pct": 11.748,
+          "calls": 679,
+          "riichi": 949,
+          "rank_delta": [
+            -0.03333,
+            -0.14586,
+            0.07919
+          ],
+          "first_pp": [
+            2.66667,
+            -1.85724,
+            7.19057
+          ],
+          "last_pp": [
+            0.33333,
+            -4.60732,
+            5.27399
+          ]
+        }
+      }
+    },
+    "mixed_plus": {
+      "east": {
+        "current": {
+          "games": 300,
+          "hands": 1678,
+          "rank_counts": [
+            76,
+            82,
+            86,
+            56
+          ],
+          "avg_rank": 2.40667,
+          "net": 1148.3,
+          "win_pct": 22.05,
+          "deal_in_pct": 10.191,
+          "calls": 324,
+          "riichi": 499,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 1662,
+          "rank_counts": [
+            73,
+            92,
+            83,
+            52
+          ],
+          "avg_rank": 2.38,
+          "net": 1271.3,
+          "win_pct": 22.864,
+          "deal_in_pct": 10.83,
+          "calls": 343,
+          "riichi": 497,
+          "rank_delta": [
+            -0.02667,
+            -0.09709,
+            0.04375
+          ],
+          "first_pp": [
+            -1,
+            -4.27016,
+            2.27016
+          ],
+          "last_pp": [
+            -1.33333,
+            -3.7773,
+            1.11063
+          ]
+        }
+      },
+      "south": {
+        "current": {
+          "games": 300,
+          "hands": 3028,
+          "rank_counts": [
+            78,
+            89,
+            81,
+            52
+          ],
+          "avg_rank": 2.35667,
+          "net": 1552.3,
+          "win_pct": 20.938,
+          "deal_in_pct": 10.271,
+          "calls": 545,
+          "riichi": 892,
+          "rank_delta": [
+            0,
+            0.0,
+            0.0
+          ],
+          "first_pp": [
+            0,
+            0.0,
+            0.0
+          ],
+          "last_pp": [
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "focus": {
+          "games": 300,
+          "hands": 3025,
+          "rank_counts": [
+            86,
+            87,
+            75,
+            52
+          ],
+          "avg_rank": 2.31,
+          "net": 2536.7,
+          "win_pct": 22.182,
+          "deal_in_pct": 10.116,
+          "calls": 610,
+          "riichi": 912,
+          "rank_delta": [
+            -0.04667,
+            -0.14181,
+            0.04847
+          ],
+          "first_pp": [
+            2.66667,
+            -1.95093,
+            7.28427
+          ],
+          "last_pp": [
+            0,
+            -3.33693,
+            3.33693
+          ]
+        }
+      }
+    }
+  }
+}

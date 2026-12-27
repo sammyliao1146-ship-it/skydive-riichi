@@ -1,0 +1,90 @@
+{
+  "version": "2.3",
+  "model": "jade-throne-2019-v2",
+  "scope": "本机四麻 human。预案按每门一张赤五、当前可见信息试算。实际收到牌后重新判断。不模拟真实的未知牌山。",
+  "installed": {
+    "probe": {
+      "model": "jade-throne-2019-v2",
+      "tool": "start_round",
+      "summary": "切西（3z）。1 向听，16 张进张未见。",
+      "baseline": "2z",
+      "discard": "3z"
+    },
+    "boxes": [
+      "切西（3z）。1 向听，15 张进张未见。",
+      "摸到七索，手切南（2z）。1 向听，17 张进张未见。"
+    ],
+    "watch": "stable snapshot, manual append, risk, correction and rollback passed",
+    "reactions": {
+      "chi": "上家打七筒，吃，用五筒、六筒，切九索。断幺九听四索、七索。",
+      "pon": "上家打七筒，碰，用七筒、七筒，切九索。断幺九听四索、七索。",
+      "daiminkan": "下家打白，大明杠白。杠成立后再报实际岭上牌。",
+      "ankan": "摸到东，暗杠东。杠成立后再报实际岭上牌。",
+      "kakan": "摸到白，加杠白。杠成立后再报实际岭上牌。"
+    },
+    "draw_examples": {
+      "tsumogiri": "摸到九索，摸切九索（9s）。1 向听，19 张进张未见。",
+      "tedashi": "摸到四筒，手切九索（9s）。听一索、四索、七索，11 张未见。"
+    },
+    "transport": "macOS app --check-local / bundled client / MCP stdio",
+    "cold_first_ms": 602.389,
+    "cold": {
+      "n": 20,
+      "p90_ms": 534.716,
+      "max_ms": 602.389
+    },
+    "open": {
+      "n": 50,
+      "p90_ms": 9.909,
+      "max_ms": 10.744
+    },
+    "append": {
+      "n": 50,
+      "p90_ms": 9.304,
+      "max_ms": 9.579
+    },
+    "reaction": {
+      "n": 50,
+      "p90_ms": 4.486,
+      "max_ms": 6.409
+    },
+    "preview": {
+      "n": 50,
+      "p90_ms": 311.197,
+      "max_ms": 380.722
+    },
+    "draw": {
+      "n": 50,
+      "p90_ms": 10.148,
+      "max_ms": 10.96
+    }
+  },
+  "latency": "桌面安装版，按耗时升序取第 ceil(0.9 × n) 项。preview 为 13 张开局并返回整张预案，交替两副手牌，含五六筒或七筒对子。reaction 为上家打七筒的追加决策。draw 为指定暗手摸九索或四筒的追加结果。cold 含新进程与首次 14 张切牌建议。open 和 append 验证原有带牌河的局面。",
+  "offline_frame_to_reaction": {
+    "n": 20,
+    "p90_ms": 257.868,
+    "max_ms": 272.292,
+    "measurement": "从第一帧六区样图到窗口收到结果，含三帧稳定、识别、去重和决策。交替两副模拟手牌，用相同上家七筒的样图各测 10 次，不含真实屏幕采集、Skydive 外部读取或游戏点击。"
+  },
+  "randomized": {
+    "seed": 7341,
+    "count": 24,
+    "draws": {
+      "tedashi": 18,
+      "tsumogiri": 6
+    },
+    "note": "24 副随机手牌和四家牌河，其中 6 次上家已立直。只读预案不改变局面。保持其他信息一致，按下一摸余牌减一追加新摸牌，24 次结果均与预案一致。仅测试一致性。"
+  },
+  "strategy_comparison": {
+    "same_results": 109,
+    "with_lookahead": 74,
+    "note": "对比提速前后完整弃牌分析。5 副基础手牌搭配多种摸牌，含赤五。"
+  },
+  "checks": {
+    "python_tests": 98,
+    "skill_cases": 31,
+    "swift_ui": true,
+    "appkit": "在窗口测试中核对 riichi.draw 和 riichi.reaction 的辅助功能值，验证过牌后异步返回的预案未覆盖实际决定。",
+    "signature_detail": "构建包严格验签通过。桌面安装后常规深度验签通过，文件内容和构建包相同。桌面附加 com.apple.FinderInfo 后严格验签报错。已通过桌面应用的本机直算入口完成验证。"
+  }
+}

@@ -1,0 +1,6 @@
+# Python 3.12, offline only
+mahjong==2.0.0
+zstandard==0.26.0
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.8.0

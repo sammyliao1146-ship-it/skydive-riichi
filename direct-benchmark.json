@@ -1,0 +1,31 @@
+{
+  "probe": {
+    "model": "jade-throne-2019-v2",
+    "tool": "start_round",
+    "summary": "切西（3z）。1 向听，16 张进张未见。",
+    "baseline": "2z",
+    "discard": "3z"
+  },
+  "boxes": [
+    "切西（3z）。1 向听，15 张进张未见。",
+    "切南（2z）。1 向听，17 张进张未见。"
+  ],
+  "transport": "macOS app --check-local / bundled client / MCP stdio",
+  "cold_first_ms": 534.648,
+  "cold": {
+    "n": 20,
+    "p90_ms": 620.845,
+    "max_ms": 688.005
+  },
+  "open": {
+    "n": 50,
+    "p90_ms": 48.927,
+    "max_ms": 50.601
+  },
+  "append": {
+    "n": 50,
+    "p90_ms": 105.43,
+    "max_ms": 106.935
+  },
+  "initial_install_observation_ms": 1664.108
+}

@@ -1,0 +1,33 @@
+# Local environments and test output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+
+# Swift builds
+*.app/
+*.dSYM/
+*.dylib
+*.o
+.build/
+build/
+dist/
+
+# Private game state, raw data and local runs
+rounds/
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+captures/
+screenshots/
+raw/
+*.zst
+output/

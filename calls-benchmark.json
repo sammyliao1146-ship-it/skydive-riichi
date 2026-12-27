@@ -1,0 +1,77 @@
+{
+  "version": "2.2",
+  "model": "jade-throne-2019-v2",
+  "strategy": "四麻 human，真人牌谱模型参与普通弃牌，做役策略与杠牌策略计算鸣牌。",
+  "offline_frame_to_reaction": {
+    "n": 20,
+    "p90_ms": 252.592,
+    "max_ms": 259.548,
+    "measurement": "复用六区样图和已开局的本机进程，按 20 帧每秒回放。从第一帧到助手收到计算结果，含三帧稳定、识别、去重和本机决策。上家新打七筒，交替使用 10 副吃牌和 10 副碰牌手牌，共两种牌型。不含屏幕采集、Skydive 读取或游戏点击，未验证实战识别准确率。"
+  },
+  "installed": {
+    "probe": {
+      "model": "jade-throne-2019-v2",
+      "tool": "start_round",
+      "summary": "切西（3z）。1 向听，16 张进张未见。",
+      "baseline": "2z",
+      "discard": "3z"
+    },
+    "boxes": [
+      "切西（3z）。1 向听，15 张进张未见。",
+      "切南（2z）。1 向听，17 张进张未见。"
+    ],
+    "watch": "stable snapshot, manual append, risk, correction and rollback passed",
+    "reactions": {
+      "chi": "上家打七筒，吃，用五筒、六筒，切九索。断幺九听四索、七索。",
+      "pon": "上家打七筒，碰，用七筒、七筒，切九索。断幺九听四索、七索。",
+      "daiminkan": "下家打白，大明杠白。杠成立后再报实际岭上牌。",
+      "ankan": "暗杠东。杠成立后再报实际岭上牌。",
+      "kakan": "加杠白。杠成立后再报实际岭上牌。"
+    },
+    "transport": "macOS app --check-local / bundled client / MCP stdio",
+    "cold_first_ms": 1324.872,
+    "cold": {
+      "n": 20,
+      "p90_ms": 890.047,
+      "max_ms": 1324.872
+    },
+    "open": {
+      "n": 50,
+      "p90_ms": 77.863,
+      "max_ms": 138.491
+    },
+    "append": {
+      "n": 50,
+      "p90_ms": 96.555,
+      "max_ms": 111.193
+    },
+    "reaction": {
+      "n": 50,
+      "p90_ms": 8.392,
+      "max_ms": 11.119
+    }
+  },
+  "latency": "桌面安装版，reaction 为本机应用收到单张新弃牌到返回鸣牌建议，交替 25 次吃和 25 次碰，不含图片识别。cold 含启动和首次 14 张切牌建议。各项 P90 取升序第 ceil(0.90 × n) 项。",
+  "actual_discard_flow": {
+    "input": "以模拟的十四张暗手开局，先记实切北，再追加对手打七筒。核对建议，仅在模拟操作相符后确认，核对来源只计一次和后续摸四索成和形。",
+    "outputs": [
+      "上家打七筒，吃，用五筒、六筒，切九索。断幺九听四索、七索。",
+      "上家打七筒，吃，用赤五筒、六筒，切九索。断幺九听四索、七索。",
+      "下家打七筒，碰，用七筒、七筒，切九索。断幺九听四索、七索。",
+      "对家打七筒，碰，用七筒、七筒，切九索。断幺九听四索、七索。",
+      "下家打七筒，过，没有可用的鸣牌组合。"
+    ]
+  },
+  "checks": {
+    "python_tests": 76,
+    "skill_cases": 31,
+    "swift_ui": true,
+    "appkit": "已在测试窗口读回 riichi.reaction 的完整吃碰信息并核对失效。没有从实际 Skydive 操作游戏。",
+    "frontend_tests": 232,
+    "frontend_detail": "同源隔离副本。默认 6 个并发时 231 项通过，桌宠尺寸滑块一项失败。未改动相关代码，4 个并发全量复跑通过。",
+    "rust_tests": 363,
+    "build": true,
+    "format": true,
+    "signature_detail": "构建包严格验签通过。桌面版常规深度验签通过，逐文件与构建包一致。桌面附加 com.apple.FinderInfo，桌面版严格验签报错。已实测桌面版可执行文件。"
+  }
+}

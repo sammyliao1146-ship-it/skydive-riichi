@@ -1,0 +1,99 @@
+{
+  "games": {
+    "test": 2002,
+    "train": 15943,
+    "validation": 2031,
+    "future": 2365
+  },
+  "train_pairs": 1617971,
+  "train_ron": 74022,
+  "negative_stride": 12,
+  "validation": {
+    "all": {
+      "pairs": 204710,
+      "ron": 9309,
+      "observed_pct": 0.426259,
+      "predicted_pct": 0.431075,
+      "observed_loss": 22.383825,
+      "estimated_loss": 22.44871,
+      "brier": 0.00407
+    },
+    "three_sets": {
+      "pairs": 2032,
+      "ron": 455,
+      "observed_pct": 2.71999,
+      "predicted_pct": 2.703326,
+      "observed_loss": 146.024629,
+      "estimated_loss": 140.388998,
+      "brier": 0.025687
+    },
+    "flush": {
+      "pairs": 1940,
+      "ron": 411,
+      "observed_pct": 2.491966,
+      "predicted_pct": 2.302107,
+      "observed_loss": 152.064512,
+      "estimated_loss": 138.52602,
+      "brier": 0.023649
+    }
+  },
+  "test": {
+    "all": {
+      "pairs": 202823,
+      "ron": 9353,
+      "observed_pct": 0.432849,
+      "predicted_pct": 0.421736,
+      "observed_loss": 22.451073,
+      "estimated_loss": 21.921338,
+      "brier": 0.00412
+    },
+    "three_sets": {
+      "pairs": 1967,
+      "ron": 468,
+      "observed_pct": 2.936563,
+      "predicted_pct": 2.637401,
+      "observed_loss": 153.109117,
+      "estimated_loss": 136.567287,
+      "brier": 0.027403
+    },
+    "flush": {
+      "pairs": 1975,
+      "ron": 410,
+      "observed_pct": 2.483945,
+      "predicted_pct": 2.326471,
+      "observed_loss": 162.268266,
+      "estimated_loss": 139.708232,
+      "brier": 0.023558
+    }
+  },
+  "future": {
+    "all": {
+      "pairs": 239083,
+      "ron": 10137,
+      "observed_pct": 0.393855,
+      "predicted_pct": 0.407333,
+      "observed_loss": 20.783677,
+      "estimated_loss": 21.525655,
+      "brier": 0.003764
+    },
+    "three_sets": {
+      "pairs": 1995,
+      "ron": 442,
+      "observed_pct": 2.634245,
+      "predicted_pct": 2.367522,
+      "observed_loss": 125.00745,
+      "estimated_loss": 120.641669,
+      "brier": 0.024762
+    },
+    "flush": {
+      "pairs": 2308,
+      "ron": 466,
+      "observed_pct": 2.355082,
+      "predicted_pct": 2.197907,
+      "observed_loss": 146.717542,
+      "estimated_loss": 130.033523,
+      "brier": 0.022476
+    }
+  },
+  "sha256": "c5dcd8e3c53b210ad379fe4002a0ea0b9b830a431c21a28bfbc24668c5092739"
+}

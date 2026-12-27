@@ -1,0 +1,75 @@
+{
+  "version": "2.1",
+  "model": "jade-throne-2019-v2",
+  "installed": {
+    "probe": {
+      "model": "jade-throne-2019-v2",
+      "tool": "start_round",
+      "summary": "切西（3z）。1 向听，16 张进张未见。",
+      "baseline": "2z",
+      "discard": "3z"
+    },
+    "boxes": [
+      "切西（3z）。1 向听，15 张进张未见。",
+      "切南（2z）。1 向听，17 张进张未见。"
+    ],
+    "watch": "stable snapshot, manual append, risk, correction and rollback passed",
+    "transport": "macOS app --check-local / bundled client / MCP stdio",
+    "cold_first_ms": 1058.634,
+    "cold": {
+      "n": 20,
+      "p90_ms": 517.031,
+      "max_ms": 1058.634
+    },
+    "open": {
+      "n": 50,
+      "p90_ms": 48.233,
+      "max_ms": 49.492
+    },
+    "append": {
+      "n": 50,
+      "p90_ms": 55.835,
+      "max_ms": 57.349
+    }
+  },
+  "offline_replay": {
+    "first_frame_to_reply": {
+      "n": 20,
+      "p90_ms": 297.085,
+      "max_ms": 298.992
+    },
+    "input": "三家同帧六区，20 FPS 定时回放，预热后的同一客户端。每局最后追加一张弃牌，计入稳定确认、识别、去重、MCP 和 Swift 回调。未采集游戏屏幕。",
+    "six_regions": {
+      "n": 100,
+      "p90_ms": 4.578,
+      "max_ms": 4.915
+    },
+    "calibration": "用户提供的四张牌桌截图共 12 个牌河区域、88 张弃牌。另核对副露、赤五和横置牌。部分图片用于校准，不能据此推断未知样本准确率。",
+    "scenarios": "手动连续同牌，重复帧，切换模式，撤销，错误修正回滚，正确修正后恢复自动，立直风险和鸣牌去重。"
+  },
+  "release_precheck": {
+    "initial_3_cold_max_ms": 1117.084,
+    "repeat": {
+      "n": 20,
+      "p90_ms": 515.454,
+      "max_ms": 531.986
+    }
+  },
+  "earlier_parallel_run": {
+    "n": 20,
+    "p90_ms": 724.941,
+    "max_ms": 1053.915,
+    "note": "启用快照复用前同时运行其他套件，与最终结果的测试负载不同。"
+  },
+  "checks": {
+    "python_tests": 72,
+    "comparison_cases": 31,
+    "frontend_tests": 232,
+    "rust_tests": 363,
+    "swift_ui": true,
+    "build": true,
+    "format": true,
+    "code_signature": true,
+    "signature_detail": "构建包严格验签通过。桌面安装后常规深度验签通过，文件内容和构建包相同。桌面自动重新附加 com.apple.FinderInfo，严格模式因此报错。桌面实际进程已完成本机计算和回归测试。"
+  }
+}

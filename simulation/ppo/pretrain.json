@@ -1,0 +1,140 @@
+{
+  "seed": 6713,
+  "games": 15943,
+  "decisions": 346973,
+  "candidate_rows": 3770816,
+  "history": [
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.9355038781534623,
+      "top1": 0.6656792645556691
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.9111412747116531,
+      "top1": 0.6712291453864487
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.9039752403002107,
+      "top1": 0.6734763363976847
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.8965032175523228,
+      "top1": 0.6739530132788559
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.8921393909136129,
+      "top1": 0.6745658835546476
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.8899351884363296,
+      "top1": 0.6748042219952333
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.8875358708829428,
+      "top1": 0.6764385427306776
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.8852672063861934,
+      "top1": 0.6780388151174668
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.8834845475692671,
+      "top1": 0.6786516853932584
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.8814759776265109,
+      "top1": 0.6776642832822608
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.8806941748396003,
+      "top1": 0.6795369424582908
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.8815085338661368,
+      "top1": 0.6783792986040177
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.8815415306727741,
+      "top1": 0.6791283622744297
+    },
+    {
+      "games": 2031,
+      "decisions": 29370,
+      "nll": 0.8788867341282824,
+      "top1": 0.6804902962206333
+    }
+  ],
+  "source": {
+    "majsoul-jade-2019.tar": {
+      "sha256": "5d19704823e60ed4114c546137b71b9ff98fe84df6f91948697847f0baf234dd",
+      "records": 13581,
+      "test_draws": 17554,
+      "test": 1206,
+      "train_draws": 216363,
+      "train": 9929,
+      "validation_draws": 18267,
+      "validation": 1261,
+      "rejected_ValueError": 1161,
+      "rejected_KeyError": 24
+    },
+    "majsoul-throne-2019.tar": {
+      "sha256": "c6e54d1b2cce000059573bb646201994986edf1bbf7d6b12d0726bad48dd9641",
+      "records": 7603,
+      "validation_draws": 11111,
+      "validation": 770,
+      "train_draws": 130677,
+      "train": 6014,
+      "test_draws": 11481,
+      "test": 796,
+      "rejected_ValueError": 23
+    },
+    "majsoul-throne-2026.tar": {
+      "sha256": "86319ea7d42ff9ec6d877567ad83d1788c5840a49abaf672e6330d6132501f02",
+      "records": 23182,
+      "unsampled": 20817,
+      "future_draws": 34148,
+      "future": 2365
+    }
+  },
+  "selected_epoch": 14,
+  "fit_seconds": 6.530012874980457,
+  "sha256": "2175bea214b08f03d40f2a3cb953d1680d1088a7b67396dfe374bef283e0f060",
+  "test": {
+    "games": 2002,
+    "decisions": 29031,
+    "nll": 0.8849690797256596,
+    "top1": 0.6768971099858772
+  },
+  "future": {
+    "games": 2365,
+    "decisions": 34141,
+    "nll": 0.8465427324825723,
+    "top1": 0.6875897015318825
+  },
+  "total_seconds": 6.614664833061397
+}
